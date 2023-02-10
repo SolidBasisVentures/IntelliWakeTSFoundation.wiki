@@ -17,17 +17,6 @@ IFilterSortPaginatorReturn should be in the RESPONSE of the API to tell the app 
 | `SORT` | `Record`<`string`, `any`\> |
 | `FILTER` | `Record`<`string`, `any`\> |
 
-## Table of contents
-
-### Properties
-
-- [active](../wiki/IPaginatorRequest#active)
-- [countPerPage](../wiki/IPaginatorRequest#countperpage)
-- [filterValues](../wiki/IPaginatorRequest#filtervalues)
-- [page](../wiki/IPaginatorRequest#page)
-- [search](../wiki/IPaginatorRequest#search)
-- [sortColumns](../wiki/IPaginatorRequest#sortcolumns)
-
 ## Properties
 
 ### active

@@ -10,17 +10,6 @@ Use SortColumnUpdate() to automatically move the primary sort to the secondary
 | :------ | :------ |
 | `T` | `Record`<`string`, `any`\> |
 
-## Table of contents
-
-### Properties
-
-- [primaryAscending](../wiki/ISortColumn#primaryascending)
-- [primaryEmptyToBottom](../wiki/ISortColumn#primaryemptytobottom)
-- [primarySort](../wiki/ISortColumn#primarysort)
-- [secondaryAscending](../wiki/ISortColumn#secondaryascending)
-- [secondaryEmptyToBottom](../wiki/ISortColumn#secondaryemptytobottom)
-- [secondarySort](../wiki/ISortColumn#secondarysort)
-
 ## Properties
 
 ### primaryAscending

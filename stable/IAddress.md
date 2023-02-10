@@ -1,15 +1,5 @@
 # Interface: IAddress
 
-## Table of contents
-
-### Properties
-
-- [address\_1](../wiki/IAddress#address_1)
-- [address\_2](../wiki/IAddress#address_2)
-- [city](../wiki/IAddress#city)
-- [state](../wiki/IAddress#state)
-- [zip](../wiki/IAddress#zip)
-
 ## Properties
 
 ### address\_1

@@ -1,12 +1,5 @@
 # Interface: IQuarter
 
-## Table of contents
-
-### Properties
-
-- [quarter](../wiki/IQuarter#quarter)
-- [year](../wiki/IQuarter#year)
-
 ## Properties
 
 ### quarter

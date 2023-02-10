@@ -1,16 +1,5 @@
 # Namespace: ICS
 
-## Table of contents
-
-### ICS
-
-- [IEvent](../wiki/ICS.IEvent)
-- [VCALENDARClose\_Text](../wiki/ICS#vcalendarclose_text)
-- [VCALENDAROpen\_Text](../wiki/ICS#vcalendaropen_text)
-- [Header](../wiki/ICS#header)
-- [ICS\_Text](../wiki/ICS#ics_text)
-- [VEVENT\_Text](../wiki/ICS#vevent_text)
-
 ## ICS
 
 • **IEvent**: `Object`

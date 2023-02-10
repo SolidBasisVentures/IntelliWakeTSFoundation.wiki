@@ -1,16 +1,5 @@
 # Namespace: UnselectedIDList
 
-## Table of contents
-
-### Unselected ID List
-
-- [IsSelected](../wiki/UnselectedIDList#isselected)
-- [SelectIDs](../wiki/UnselectedIDList#selectids)
-- [SelectedBetween](../wiki/UnselectedIDList#selectedbetween)
-- [SelectedIDs](../wiki/UnselectedIDList#selectedids)
-- [ToggleUnSelectedID](../wiki/UnselectedIDList#toggleunselectedid)
-- [UnSelectIDs](../wiki/UnselectedIDList#unselectids)
-
 ## Unselected ID List
 
 ### IsSelected

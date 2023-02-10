@@ -1,14 +1,5 @@
 # Enumeration: EQuarter
 
-## Table of contents
-
-### Enumeration Members
-
-- [Q1](../wiki/EQuarter#q1)
-- [Q2](../wiki/EQuarter#q2)
-- [Q3](../wiki/EQuarter#q3)
-- [Q4](../wiki/EQuarter#q4)
-
 ## Enumeration Members
 
 ### Q1

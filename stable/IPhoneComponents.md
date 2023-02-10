@@ -1,15 +1,5 @@
 # Interface: IPhoneComponents
 
-## Table of contents
-
-### Properties
-
-- [areaCode](../wiki/IPhoneComponents#areacode)
-- [countryCode](../wiki/IPhoneComponents#countrycode)
-- [exchangeNumber](../wiki/IPhoneComponents#exchangenumber)
-- [extension](../wiki/IPhoneComponents#extension)
-- [subscriberNumber](../wiki/IPhoneComponents#subscribernumber)
-
 ## Properties
 
 ### areaCode

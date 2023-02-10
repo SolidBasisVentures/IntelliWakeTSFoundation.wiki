@@ -1,12 +1,5 @@
 # Interface: IWeekNumber
 
-## Table of contents
-
-### Properties
-
-- [week](../wiki/IWeekNumber#week)
-- [year](../wiki/IWeekNumber#year)
-
 ## Properties
 
 ### week

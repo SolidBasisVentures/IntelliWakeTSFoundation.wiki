@@ -1,14 +1,5 @@
 # Interface: ISearchOptions
 
-## Table of contents
-
-### Properties
-
-- [limit](../wiki/ISearchOptions#limit)
-- [matchFromTerm](../wiki/ISearchOptions#matchfromterm)
-- [matchSomeTerm](../wiki/ISearchOptions#matchsometerm)
-- [matchUntilTerm](../wiki/ISearchOptions#matchuntilterm)
-
 ## Properties
 
 ### limit

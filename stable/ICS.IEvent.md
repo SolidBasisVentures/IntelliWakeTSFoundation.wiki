@@ -2,26 +2,6 @@
 
 [ICS](../wiki/ICS).IEvent
 
-## Table of contents
-
-### Properties
-
-- [UID](../wiki/ICS.IEvent#uid)
-- [alarmTriggerMinutes](../wiki/ICS.IEvent#alarmtriggerminutes)
-- [dateTimeCreated](../wiki/ICS.IEvent#datetimecreated)
-- [dateTimeEnd](../wiki/ICS.IEvent#datetimeend)
-- [dateTimeModified](../wiki/ICS.IEvent#datetimemodified)
-- [dateTimeStart](../wiki/ICS.IEvent#datetimestart)
-- [description](../wiki/ICS.IEvent#description)
-- [durationMinutes](../wiki/ICS.IEvent#durationminutes)
-- [location](../wiki/ICS.IEvent#location)
-- [location\_altrep](../wiki/ICS.IEvent#location_altrep)
-- [organizerEmail](../wiki/ICS.IEvent#organizeremail)
-- [organizerName](../wiki/ICS.IEvent#organizername)
-- [priority](../wiki/ICS.IEvent#priority)
-- [subject](../wiki/ICS.IEvent#subject)
-- [timezone](../wiki/ICS.IEvent#timezone)
-
 ## Properties
 
 ### UID

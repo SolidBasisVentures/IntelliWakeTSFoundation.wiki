@@ -14,17 +14,6 @@ currentOffset = More used by the database, but this would be the offset (e.g. 51
 | :------ | :------ |
 | `T` | `Record`<`string`, `any`\> |
 
-## Table of contents
-
-### Properties
-
-- [countPerPage](../wiki/IPaginatorResponse#countperpage)
-- [currentOffset](../wiki/IPaginatorResponse#currentoffset)
-- [page](../wiki/IPaginatorResponse#page)
-- [pageCount](../wiki/IPaginatorResponse#pagecount)
-- [rowCount](../wiki/IPaginatorResponse#rowcount)
-- [rows](../wiki/IPaginatorResponse#rows)
-
 ## Properties
 
 ### countPerPage

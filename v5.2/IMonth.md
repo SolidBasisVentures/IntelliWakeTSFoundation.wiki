@@ -1,12 +1,5 @@
 # Interface: IMonth
 
-## Table of contents
-
-### Properties
-
-- [monthOneBased](../wiki/IMonth#monthonebased)
-- [year](../wiki/IMonth#year)
-
 ## Properties
 
 ### monthOneBased

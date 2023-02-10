@@ -1,329 +1,8 @@
 # IntelliwakeTSFoundations Documentation
 
-## Table of contents
-
-### ICS
+## ICS
 
 - [ICS](../wiki/ICS)
-
-### Unselected ID List
-
-- [UnselectedIDList](../wiki/UnselectedIDList)
-- [TNumberObject](../wiki/Exports#tnumberobject)
-- [SelectBetweenIDs](../wiki/Exports#selectbetweenids)
-- [ToID](../wiki/Exports#toid)
-
-### Date Manager
-
-- [EQuarter](../wiki/EQuarter)
-- [IDates](../wiki/IDates)
-- [IMonth](../wiki/IMonth)
-- [IQuarter](../wiki/IQuarter)
-- [IWeekNumber](../wiki/IWeekNumber)
-- [TAdjustment](../wiki/Exports#tadjustment)
-- [TDateAny](../wiki/Exports#tdateany)
-- [TDateFormat](../wiki/Exports#tdateformat)
-- [TDateOnlyAdjustment](../wiki/Exports#tdateonlyadjustment)
-- [TDateOnlyDuration](../wiki/Exports#tdateonlyduration)
-- [TDateParseOptions](../wiki/Exports#tdateparseoptions)
-- [TDuration](../wiki/Exports#tduration)
-- [TTimeOnlyAdjustment](../wiki/Exports#ttimeonlyadjustment)
-- [TTimeOnlyDuration](../wiki/Exports#ttimeonlyduration)
-- [TTimeZoneOlsonStructure](../wiki/Exports#ttimezoneolsonstructure)
-- [DATE\_FORMAT\_DATE](../wiki/Exports#date_format_date)
-- [DATE\_FORMAT\_DATE\_DISPLAY](../wiki/Exports#date_format_date_display)
-- [DATE\_FORMAT\_DATE\_DISPLAY\_DOW](../wiki/Exports#date_format_date_display_dow)
-- [DATE\_FORMAT\_DATE\_DISPLAY\_DOW\_LONG](../wiki/Exports#date_format_date_display_dow_long)
-- [DATE\_FORMAT\_DATE\_DISPLAY\_LONG](../wiki/Exports#date_format_date_display_long)
-- [DATE\_FORMAT\_DATE\_TIME](../wiki/Exports#date_format_date_time)
-- [DATE\_FORMAT\_DATE\_TIME\_DISPLAY](../wiki/Exports#date_format_date_time_display)
-- [DATE\_FORMAT\_DATE\_TIME\_DISPLAY\_DOW](../wiki/Exports#date_format_date_time_display_dow)
-- [DATE\_FORMAT\_DATE\_TIME\_DISPLAY\_DOW\_LONG](../wiki/Exports#date_format_date_time_display_dow_long)
-- [DATE\_FORMAT\_DATE\_TIME\_DISPLAY\_LONG](../wiki/Exports#date_format_date_time_display_long)
-- [DATE\_FORMAT\_TIME\_DISPLAY](../wiki/Exports#date_format_time_display)
-- [DATE\_FORMAT\_TIME\_NO\_SECONDS](../wiki/Exports#date_format_time_no_seconds)
-- [DATE\_FORMAT\_TIME\_SECONDS](../wiki/Exports#date_format_time_seconds)
-- [MonthNames](../wiki/Exports#monthnames)
-- [TimeZoneOlsonsAll](../wiki/Exports#timezoneolsonsall)
-- [WeekDays](../wiki/Exports#weekdays)
-- [CurrentTimeZone](../wiki/Exports#currenttimezone)
-- [DateAdjustTS](../wiki/Exports#dateadjustts)
-- [DateCompare](../wiki/Exports#datecompare)
-- [DateComponent](../wiki/Exports#datecomponent)
-- [DateDayOfWeek](../wiki/Exports#datedayofweek)
-- [DateDiff](../wiki/Exports#datediff)
-- [DateDiffComponents](../wiki/Exports#datediffcomponents)
-- [DateDiffLongDescription](../wiki/Exports#datedifflongdescription)
-- [DateDoWSundayZero](../wiki/Exports#datedowsundayzero)
-- [DateFormat](../wiki/Exports#dateformat)
-- [DateFormatAny](../wiki/Exports#dateformatany)
-- [DateFromWeekNumber](../wiki/Exports#datefromweeknumber)
-- [DateICS](../wiki/Exports#dateics)
-- [DateISO](../wiki/Exports#dateiso)
-- [DateIsWeekend](../wiki/Exports#dateisweekend)
-- [DateMonth](../wiki/Exports#datemonth)
-- [DateObject](../wiki/Exports#dateobject)
-- [DateOnly](../wiki/Exports#dateonly)
-- [DateOnlyNull](../wiki/Exports#dateonlynull)
-- [DateParseTS](../wiki/Exports#dateparsets)
-- [DateQuarter](../wiki/Exports#datequarter)
-- [DateWeekISONumber](../wiki/Exports#dateweekisonumber)
-- [DateWeekNumber](../wiki/Exports#dateweeknumber)
-- [DatesBetween](../wiki/Exports#datesbetween)
-- [DatesFromWeekNumber](../wiki/Exports#datesfromweeknumber)
-- [DatesMonth](../wiki/Exports#datesmonth)
-- [DatesQuarter](../wiki/Exports#datesquarter)
-- [DaysInMonth](../wiki/Exports#daysinmonth)
-- [DaysInMonthYear](../wiki/Exports#daysinmonthyear)
-- [DurationLongDescription](../wiki/Exports#durationlongdescription)
-- [ESTTodayDate](../wiki/Exports#esttodaydate)
-- [ESTTodayDateTimeLabel](../wiki/Exports#esttodaydatetimelabel)
-- [HHcmmcss](../wiki/Exports#hhcmmcss)
-- [IANAOffset](../wiki/Exports#ianaoffset)
-- [IANAZoneAbbr](../wiki/Exports#ianazoneabbr)
-- [InitialDateMonth](../wiki/Exports#initialdatemonth)
-- [InitialDateQuarter](../wiki/Exports#initialdatequarter)
-- [IsDateString](../wiki/Exports#isdatestring)
-- [ManualParse](../wiki/Exports#manualparse)
-- [NowISOString](../wiki/Exports#nowisostring)
-- [SortCompareDate](../wiki/Exports#sortcomparedate)
-- [SortCompareDateNull](../wiki/Exports#sortcomparedatenull)
-- [StringHasDateData](../wiki/Exports#stringhasdatedata)
-- [StringHasTimeData](../wiki/Exports#stringhastimedata)
-- [StringHasTimeZoneData](../wiki/Exports#stringhastimezonedata)
-- [TSDays](../wiki/Exports#tsdays)
-- [TSHours](../wiki/Exports#tshours)
-- [TSMinutes](../wiki/Exports#tsminutes)
-- [TSMonthsEstimate](../wiki/Exports#tsmonthsestimate)
-- [TSSeconds](../wiki/Exports#tsseconds)
-- [TSWeeks](../wiki/Exports#tsweeks)
-- [TSYearsEstimate](../wiki/Exports#tsyearsestimate)
-- [TimeFloorMinute](../wiki/Exports#timefloorminute)
-- [TimeOnly](../wiki/Exports#timeonly)
-- [TimeSeries](../wiki/Exports#timeseries)
-- [TimeZoneOlsonsAmerica](../wiki/Exports#timezoneolsonsamerica)
-- [TimeZoneOlsonsAmericaCommon](../wiki/Exports#timezoneolsonsamericacommon)
-- [WeekNumberAdjust](../wiki/Exports#weeknumberadjust)
-- [WeeksFromLabel](../wiki/Exports#weeksfromlabel)
-- [YYYYMMDDHHmmss](../wiki/Exports#yyyymmddhhmmss)
-- [YYYY\_MM\_DD\_HH\_mm\_ss](../wiki/Exports#yyyy_mm_dd_hh_mm_ss)
-- [YYYYsMMsDD](../wiki/Exports#yyyysmmsdd)
-- [YYYYsMMsDDsHHcmmcss](../wiki/Exports#yyyysmmsddshhcmmcss)
-
-### Stage
-
-- [Stages](../wiki/Stages)
-- [GetStage](../wiki/Exports#getstage)
-- [GetStageName](../wiki/Exports#getstagename)
-- [IsStage](../wiki/Exports#isstage)
-- [IsStageDevFocused](../wiki/Exports#isstagedevfocused)
-- [IsStageDevTestFocused](../wiki/Exports#isstagedevtestfocused)
-- [IsStageTestFocused](../wiki/Exports#isstagetestfocused)
-
-### Functions
-
-- [IAddress](../wiki/IAddress)
-- [AddressCopy](../wiki/Exports#addresscopy)
-- [AddressMultiRow](../wiki/Exports#addressmultirow)
-- [AddressSingleRow](../wiki/Exports#addresssinglerow)
-- [AddressValid](../wiki/Exports#addressvalid)
-- [ArrayRange](../wiki/Exports#arrayrange)
-- [ArrayToGuidString](../wiki/Exports#arraytoguidstring)
-- [AverageNumber](../wiki/Exports#averagenumber)
-- [AverageNumberNull](../wiki/Exports#averagenumbernull)
-- [CleanDivide](../wiki/Exports#cleandivide)
-- [CleanDivideNull](../wiki/Exports#cleandividenull)
-- [CleanNumber](../wiki/Exports#cleannumber)
-- [CleanNumberNull](../wiki/Exports#cleannumbernull)
-- [CleanNumbers](../wiki/Exports#cleannumbers)
-- [CoalesceFalsey](../wiki/Exports#coalescefalsey)
-- [ColorBrightnessHex](../wiki/Exports#colorbrightnesshex)
-- [ColorBrightnessRGB](../wiki/Exports#colorbrightnessrgb)
-- [FormUrlEncoded](../wiki/Exports#formurlencoded)
-- [GenerateUUID](../wiki/Exports#generateuuid)
-- [GoogleMapsAddressLink](../wiki/Exports#googlemapsaddresslink)
-- [GoogleMapsGPSLink](../wiki/Exports#googlemapsgpslink)
-- [GreaterNumber](../wiki/Exports#greaternumber)
-- [GreaterNumberNull](../wiki/Exports#greaternumbernull)
-- [InvertColorHex](../wiki/Exports#invertcolorhex)
-- [InvertColorRGB](../wiki/Exports#invertcolorrgb)
-- [IsOn](../wiki/Exports#ison)
-- [IsValidInputDecimal](../wiki/Exports#isvalidinputdecimal)
-- [JSONParse](../wiki/Exports#jsonparse)
-- [JSONStringToObject](../wiki/Exports#jsonstringtoobject)
-- [LeastNumber](../wiki/Exports#leastnumber)
-- [LeastNumberNull](../wiki/Exports#leastnumbernull)
-- [ObjectToJSONString](../wiki/Exports#objecttojsonstring)
-- [OmitFalsey](../wiki/Exports#omitfalsey)
-- [OmitProperty](../wiki/Exports#omitproperty)
-- [OmitUndefined](../wiki/Exports#omitundefined)
-- [PickProperty](../wiki/Exports#pickproperty)
-- [PropertiesExist](../wiki/Exports#propertiesexist)
-- [PropertiesNotFalsey](../wiki/Exports#propertiesnotfalsey)
-- [RBGFromHex](../wiki/Exports#rbgfromhex)
-- [RemoveEnding](../wiki/Exports#removeending)
-- [RemoveStarting](../wiki/Exports#removestarting)
-- [ReplaceAll](../wiki/Exports#replaceall)
-- [RoundTo](../wiki/Exports#roundto)
-- [Sleep](../wiki/Exports#sleep)
-- [StringToByteArray](../wiki/Exports#stringtobytearray)
-- [ToArray](../wiki/Exports#toarray)
-- [Trunc](../wiki/Exports#trunc)
-- [ValidNumbers](../wiki/Exports#validnumbers)
-- [ab2str](../wiki/Exports#ab2str)
-- [everyAsync](../wiki/Exports#everyasync)
-- [filterAsync](../wiki/Exports#filterasync)
-- [findAsync](../wiki/Exports#findasync)
-- [isAB](../wiki/Exports#isab)
-- [someAsync](../wiki/Exports#someasync)
-- [str2ab](../wiki/Exports#str2ab)
-
-### Sort Search
-
-- [IPaginatorRequest](../wiki/IPaginatorRequest)
-- [IPaginatorResponse](../wiki/IPaginatorResponse)
-- [ISearchOptions](../wiki/ISearchOptions)
-- [ISortColumn](../wiki/ISortColumn)
-- [TFindIsActive](../wiki/Exports#tfindisactive)
-- [TSortColumnToBottom](../wiki/Exports#tsortcolumntobottom)
-- [initialFilterSortPaginator](../wiki/Exports#initialfiltersortpaginator)
-- [initialSortColumn](../wiki/Exports#initialsortcolumn)
-- [FindIsActive](../wiki/Exports#findisactive)
-- [FindIsActiveString](../wiki/Exports#findisactivestring)
-- [ObjectContainsSearch](../wiki/Exports#objectcontainssearch)
-- [ObjectContainsSearchTerms](../wiki/Exports#objectcontainssearchterms)
-- [PagesForRange](../wiki/Exports#pagesforrange)
-- [ReSortOrder](../wiki/Exports#resortorder)
-- [SearchRow](../wiki/Exports#searchrow)
-- [SearchRows](../wiki/Exports#searchrows)
-- [SearchSort](../wiki/Exports#searchsort)
-- [SearchTerms](../wiki/Exports#searchterms)
-- [SortColumnUpdate](../wiki/Exports#sortcolumnupdate)
-- [SortColumns](../wiki/Exports#sortcolumns)
-- [SortCompare](../wiki/Exports#sortcompare)
-- [SortCompareNull](../wiki/Exports#sortcomparenull)
-- [SortIndex](../wiki/Exports#sortindex)
-- [SortIndexNull](../wiki/Exports#sortindexnull)
-- [SortPerArray](../wiki/Exports#sortperarray)
-- [StringContainsSearch](../wiki/Exports#stringcontainssearch)
-- [StringContainsSearchTerms](../wiki/Exports#stringcontainssearchterms)
-- [StringFindIsActive](../wiki/Exports#stringfindisactive)
-- [TermsToSearch](../wiki/Exports#termstosearch)
-
-### String Manipulation
-
-- [IPhoneComponents](../wiki/IPhoneComponents)
-- [AddS](../wiki/Exports#adds)
-- [AsteriskMatch](../wiki/Exports#asteriskmatch)
-- [BuildPath](../wiki/Exports#buildpath)
-- [CleanScripts](../wiki/Exports#cleanscripts)
-- [DigitsNth](../wiki/Exports#digitsnth)
-- [DisplayNameFromFL](../wiki/Exports#displaynamefromfl)
-- [DisplayNameFromObject](../wiki/Exports#displaynamefromobject)
-- [EllipsesAtMax](../wiki/Exports#ellipsesatmax)
-- [FormatExternalURL](../wiki/Exports#formatexternalurl)
-- [FormatPhoneNumber](../wiki/Exports#formatphonenumber)
-- [FormatPhoneNumberDots](../wiki/Exports#formatphonenumberdots)
-- [FormatPhoneNumberOld](../wiki/Exports#formatphonenumberold)
-- [FormatSSN](../wiki/Exports#formatssn)
-- [FormatZip](../wiki/Exports#formatzip)
-- [HTMLToText](../wiki/Exports#htmltotext)
-- [LeftPad](../wiki/Exports#leftpad)
-- [PhoneComponents](../wiki/Exports#phonecomponents)
-- [RandomKey](../wiki/Exports#randomkey)
-- [RandomString](../wiki/Exports#randomstring)
-- [ReplaceLinks](../wiki/Exports#replacelinks)
-- [RightPad](../wiki/Exports#rightpad)
-- [ShortNumber](../wiki/Exports#shortnumber)
-- [TextToHTML](../wiki/Exports#texttohtml)
-- [ToCamelCase](../wiki/Exports#tocamelcase)
-- [ToCurrency](../wiki/Exports#tocurrency)
-- [ToCurrencyBlank](../wiki/Exports#tocurrencyblank)
-- [ToCurrencyDash](../wiki/Exports#tocurrencydash)
-- [ToCurrencyMax](../wiki/Exports#tocurrencymax)
-- [ToDigits](../wiki/Exports#todigits)
-- [ToDigitsBlank](../wiki/Exports#todigitsblank)
-- [ToDigitsBlankMax](../wiki/Exports#todigitsblankmax)
-- [ToDigitsDash](../wiki/Exports#todigitsdash)
-- [ToDigitsDashMax](../wiki/Exports#todigitsdashmax)
-- [ToDigitsMax](../wiki/Exports#todigitsmax)
-- [ToFirstLetterUpper](../wiki/Exports#tofirstletterupper)
-- [ToFirstLetterUpperSmart](../wiki/Exports#tofirstletteruppersmart)
-- [ToInitials](../wiki/Exports#toinitials)
-- [ToKebabCase](../wiki/Exports#tokebabcase)
-- [ToPascalCase](../wiki/Exports#topascalcase)
-- [ToPercent](../wiki/Exports#topercent)
-- [ToPercentBlank](../wiki/Exports#topercentblank)
-- [ToPercentDash](../wiki/Exports#topercentdash)
-- [ToPercentMax](../wiki/Exports#topercentmax)
-- [ToSnakeCase](../wiki/Exports#tosnakecase)
-- [ToStringArray](../wiki/Exports#tostringarray)
-- [ToUpperCaseWords](../wiki/Exports#touppercasewords)
-- [ToWords](../wiki/Exports#towords)
-- [UCWords](../wiki/Exports#ucwords)
-
-### Data Constructs
-
-- [DeepNullable](../wiki/Exports#deepnullable)
-- [IChanges](../wiki/Exports#ichanges)
-- [IIDChanges](../wiki/Exports#iidchanges)
-- [IIDObject](../wiki/Exports#iidobject)
-- [Nullable](../wiki/Exports#nullable)
-- [initialChanges](../wiki/Exports#initialchanges)
-- [initialIDChanges](../wiki/Exports#initialidchanges)
-- [AddChange](../wiki/Exports#addchange)
-- [AddIDChange](../wiki/Exports#addidchange)
-- [AddIDChanges](../wiki/Exports#addidchanges)
-- [ArrayWithIDChanges](../wiki/Exports#arraywithidchanges)
-- [ChangeArrayByIDOrUUID](../wiki/Exports#changearraybyidoruuid)
-- [ChangeValueChanges](../wiki/Exports#changevaluechanges)
-- [CombineArrayWithIDOrUUIDChanges](../wiki/Exports#combinearraywithidoruuidchanges)
-- [DataToCSVExport](../wiki/Exports#datatocsvexport)
-- [DataToCSVExportNoQuotes](../wiki/Exports#datatocsvexportnoquotes)
-- [DataToTabDelim](../wiki/Exports#datatotabdelim)
-- [IsEqual](../wiki/Exports#isequal)
-- [IsJSON](../wiki/Exports#isjson)
-- [ObjectDiffs](../wiki/Exports#objectdiffs)
-- [ObjectWithChanges](../wiki/Exports#objectwithchanges)
-- [ReduceObjectToOtherKeys](../wiki/Exports#reduceobjecttootherkeys)
-- [RemoveDupProperties](../wiki/Exports#removedupproperties)
-- [RemoveDupPropertiesByID](../wiki/Exports#removeduppropertiesbyid)
-- [RemoveDupPropertiesByIDArray](../wiki/Exports#removeduppropertiesbyidarray)
-
-### Console Log Table
-
-- [TConsoleLogTableColumnDef](../wiki/Exports#tconsolelogtablecolumndef)
-- [TConsoleLogTableDef](../wiki/Exports#tconsolelogtabledef)
-- [ConsoleColor](../wiki/Exports#consolecolor)
-- [initialConsoleLogTableDef](../wiki/Exports#initialconsolelogtabledef)
-- [consoleLogTable](../wiki/Exports#consolelogtable)
-
-### Object Constraint
-
-- [TObjectConstraint](../wiki/Exports#tobjectconstraint)
-- [TObjectFieldConstraint](../wiki/Exports#tobjectfieldconstraint)
-- [TObjectFromFormDataOptions](../wiki/Exports#tobjectfromformdataoptions)
-- [ConstrainObject](../wiki/Exports#constrainobject)
-- [ObjectFromFormData](../wiki/Exports#objectfromformdata)
-
-### Evaluator
-
-- [TVariables](../wiki/Exports#tvariables)
-- [EvaluateCondition](../wiki/Exports#evaluatecondition)
-- [EvaluateString](../wiki/Exports#evaluatestring)
-
-### DeepEqual
-
-- [DeepEqual](../wiki/Exports#deepequal)
-- [SubsetEqual](../wiki/Exports#subsetequal)
-- [SubsetFormEqual](../wiki/Exports#subsetformequal)
-
-### Enums
-
-- [EnumKeyFromValue](../wiki/Exports#enumkeyfromvalue)
-- [EnumKeys](../wiki/Exports#enumkeys)
-- [EnumValueFromKey](../wiki/Exports#enumvaluefromkey)
-- [EnumValues](../wiki/Exports#enumvalues)
 
 ## Unselected ID List
 
@@ -5731,7 +5410,7 @@ UCWords('This is awesome')
 
 #### Defined in
 
-[DataConstructs.ts:603](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L603)
+[DataConstructs.ts:605](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L605)
 
 ___
 
@@ -5818,7 +5497,7 @@ ___
 
 #### Defined in
 
-[DataConstructs.ts:596](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L596)
+[DataConstructs.ts:598](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L598)
 
 ___
 
@@ -5992,7 +5671,7 @@ const updatedEmployees = ArrayWithIDChanges(employees, idChanges) // result: [{i
 
 #### Defined in
 
-[DataConstructs.ts:220](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L220)
+[DataConstructs.ts:222](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L222)
 
 ___
 
@@ -6002,10 +5681,14 @@ ___
 
 Returns a new state for an array with elements uniquely identifiable by id or uuid, leaving it in the same order it found it.
 
+**`Example`**
+
+```ts
 const [data, setData] = useState([{id: 1, name: 'Bob', age: 35}, {uuid: 'abcd', name: 'John', age: 40}])
 
 setData(prevState => ChangeArrayByIDOrUUID(prevState, {id: 1, name: 'Bobby'}))
 setData(prevState => ChangeArrayByIDOrUUID(prevState, {uuid: 'abcd', age: 42}))
+```
 
 #### Type parameters
 
@@ -6027,7 +5710,7 @@ setData(prevState => ChangeArrayByIDOrUUID(prevState, {uuid: 'abcd', age: 42}))
 
 #### Defined in
 
-[DataConstructs.ts:172](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L172)
+[DataConstructs.ts:173](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L173)
 
 ___
 
@@ -6068,10 +5751,14 @@ ___
 
 Combines original value arrays with changed values, and produces a new set, in order
 
+**`Example`**
+
+```ts
 const original = [{id: 1, name: 'Bob', age: 35}, {id: 2, name: 'Sally', age: 25}]
 const changes = [{id: 1, name: 'Bobby'}, {uuid: 'abcd', age: 42}]
 
 CombineArrayWithIDOrUUIDChanges(original, changes) = [{id: 1, name: 'Bobby', age: 35}, {id: 2, name: 'Sally', age: 25}, {uuid: 'abcd', age: 42}]
+```
 
 #### Type parameters
 
@@ -6093,7 +5780,7 @@ CombineArrayWithIDOrUUIDChanges(original, changes) = [{id: 1, name: 'Bobby', age
 
 #### Defined in
 
-[DataConstructs.ts:204](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L204)
+[DataConstructs.ts:206](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L206)
 
 ___
 
@@ -6118,7 +5805,7 @@ click event on it to download the file.
 
 #### Defined in
 
-[DataConstructs.ts:227](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L227)
+[DataConstructs.ts:229](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L229)
 
 ___
 
@@ -6142,7 +5829,7 @@ click event on it to download the file.
 
 #### Defined in
 
-[DataConstructs.ts:251](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L251)
+[DataConstructs.ts:253](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L253)
 
 ___
 
@@ -6172,7 +5859,7 @@ Converts an array of records into a tab-delimited string, usable by Excel
 
 #### Defined in
 
-[DataConstructs.ts:274](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L274)
+[DataConstructs.ts:276](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L276)
 
 ___
 
@@ -6194,7 +5881,7 @@ ___
 
 #### Defined in
 
-[DataConstructs.ts:332](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L332)
+[DataConstructs.ts:334](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L334)
 
 ___
 
@@ -6216,7 +5903,7 @@ Checks if a string is a valid JSON structure
 
 #### Defined in
 
-[DataConstructs.ts:309](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L309)
+[DataConstructs.ts:311](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L311)
 
 ___
 
@@ -6253,7 +5940,7 @@ ObjectDiffs(data, data2, 'id')
 
 #### Defined in
 
-[DataConstructs.ts:551](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L551)
+[DataConstructs.ts:553](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L553)
 
 ___
 
@@ -6329,7 +6016,7 @@ ReduceObjectToOtherKeys(data, data2, ['age'])
 
 #### Defined in
 
-[DataConstructs.ts:579](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L579)
+[DataConstructs.ts:581](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L581)
 
 ___
 
@@ -6375,7 +6062,7 @@ RemoveDupProperties(data, data2)
 
 #### Defined in
 
-[DataConstructs.ts:439](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L439)
+[DataConstructs.ts:441](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L441)
 
 ___
 
@@ -6425,7 +6112,7 @@ RemoveDupPropertiesByID(data, data2)
 
 #### Defined in
 
-[DataConstructs.ts:475](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L475)
+[DataConstructs.ts:477](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L477)
 
 ___
 
@@ -6473,7 +6160,7 @@ RemoveDupPropertiesByIDArray(data, data2)
 
 #### Defined in
 
-[DataConstructs.ts:515](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L515)
+[DataConstructs.ts:517](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/blob/07249ec/src/DataConstructs.ts#L517)
 
 ## Console Log Table
 

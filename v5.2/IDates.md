@@ -1,12 +1,5 @@
 # Interface: IDates
 
-## Table of contents
-
-### Properties
-
-- [end](../wiki/IDates#end)
-- [start](../wiki/IDates#start)
-
 ## Properties
 
 ### end

@@ -1,18 +1,5 @@
 # Enumeration: Stages
 
-## Table of contents
-
-### Enumeration Members
-
-- [Demo](../wiki/Stages#demo)
-- [Dev](../wiki/Stages#dev)
-- [Local](../wiki/Stages#local)
-- [Migrate](../wiki/Stages#migrate)
-- [Prod](../wiki/Stages#prod)
-- [ProdSupport](../wiki/Stages#prodsupport)
-- [QA](../wiki/Stages#qa)
-- [Test](../wiki/Stages#test)
-
 ## Enumeration Members
 
 ### Demo
