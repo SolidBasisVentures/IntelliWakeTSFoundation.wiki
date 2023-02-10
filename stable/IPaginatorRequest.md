@@ -32,7 +32,7 @@ IFilterSortPaginatorReturn should be in the RESPONSE of the API to tell the app 
 
 ### active
 
-• **active**: [`TFindIsActive`](../wiki/Home#tfindisactive)
+• **active**: [`TFindIsActive`](../wiki/Exports#tfindisactive)
 
 #### Defined in
 

@@ -35,7 +35,7 @@ ___
 
 ### primaryEmptyToBottom
 
-• **primaryEmptyToBottom**: [`TSortColumnToBottom`](../wiki/Home#tsortcolumntobottom)
+• **primaryEmptyToBottom**: [`TSortColumnToBottom`](../wiki/Exports#tsortcolumntobottom)
 
 #### Defined in
 
@@ -65,7 +65,7 @@ ___
 
 ### secondaryEmptyToBottom
 
-• **secondaryEmptyToBottom**: [`TSortColumnToBottom`](../wiki/Home#tsortcolumntobottom)
+• **secondaryEmptyToBottom**: [`TSortColumnToBottom`](../wiki/Exports#tsortcolumntobottom)
 
 #### Defined in
 

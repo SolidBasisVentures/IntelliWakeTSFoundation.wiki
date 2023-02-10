@@ -21,7 +21,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `item` | [`TNumberObject`](../wiki/Home#tnumberobject) |
+| `item` | [`TNumberObject`](../wiki/Exports#tnumberobject) |
 | `unselectedIDs` | `number`[] |
 
 #### Returns
@@ -42,7 +42,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `ids` | [`TNumberObject`](../wiki/Home#tnumberobject)[] |
+| `ids` | [`TNumberObject`](../wiki/Exports#tnumberobject)[] |
 | `unselectedIDs` | `number`[] |
 
 #### Returns
@@ -63,7 +63,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `allIDs` | [`TNumberObject`](../wiki/Home#tnumberobject)[] |
+| `allIDs` | [`TNumberObject`](../wiki/Exports#tnumberobject)[] |
 | `lastID` | `number` |
 | `nextID` | `number` |
 | `unselectedIDs` | `number`[] |
@@ -86,7 +86,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `items` | [`TNumberObject`](../wiki/Home#tnumberobject)[] |
+| `items` | [`TNumberObject`](../wiki/Exports#tnumberobject)[] |
 | `unselectedIDs` | `number`[] |
 
 #### Returns
@@ -128,7 +128,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `ids` | [`TNumberObject`](../wiki/Home#tnumberobject)[] |
+| `ids` | [`TNumberObject`](../wiki/Exports#tnumberobject)[] |
 | `unselectedIDs` | `number`[] |
 
 #### Returns
