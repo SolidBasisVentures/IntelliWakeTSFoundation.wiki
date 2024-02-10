@@ -79,7 +79,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#Formatting",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -96,7 +96,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -177,7 +178,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "1c8a35fe176ddfc2",
+  "active": "e8fb67944d7869e7",
   "lastOpenFiles": [
     "dev/Date Management/Date Management Functions.md",
     "dev/Date Management/Date-Time Management Functions.md",
