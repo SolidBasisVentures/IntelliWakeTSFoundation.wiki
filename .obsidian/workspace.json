@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dev/Home.md",
+                "file": "dev/Date Management/Date-Time Management Functions.md",
                 "mode": "source",
                 "source": false
               }
@@ -26,18 +26,31 @@
         "type": "tabs",
         "children": [
           {
+            "id": "ffb00ebe1f1c7583",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "dev/Date Management/Date-Time Management Functions.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "bb799bdefb9dc0e6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dev/Home.md",
+                "file": "dev/Date Management/Date Management Functions.md",
                 "mode": "source",
                 "source": true
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -103,7 +116,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "dev/Home.md",
+                "file": "dev/Date Management/Date-Time Management Functions.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -120,7 +133,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "dev/Home.md",
+                "file": "dev/Date Management/Date-Time Management Functions.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -143,7 +156,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dev/Home.md"
+                "file": "dev/Date Management/Date-Time Management Functions.md"
               }
             }
           }
@@ -166,8 +179,8 @@
   },
   "active": "1c8a35fe176ddfc2",
   "lastOpenFiles": [
-    "dev/Date Management/Date-Time Management Functions.md",
     "dev/Date Management/Date Management Functions.md",
+    "dev/Date Management/Date-Time Management Functions.md",
     "dev/Home.md",
     "dev/Date Management",
     "Date Functions.md",

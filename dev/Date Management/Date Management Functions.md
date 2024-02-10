@@ -1,9 +1,9 @@
 
 [[Home]]
-### Date-only function
-The `DateOnly/DateOnlyNull(date, options)` function provides a significant amount of power when you do not need to deal with times.  DateOnly returns a value in 'YYYY-MM-DD' format (unless `{formatLocale: true}` is passed as an option, in which case it returns the date in the users local format (e.g. reversed M/D, D/M for US vs. Europe).  If the date is invalid, it will return today's date.  `DateOnlyNull()` will return a null if an invalid date is passed.
+# DateOnly() function
+The `DateOnly/DateOnlyNull(date, options)` functions provide a significant amount of power when you do not need to deal with dates.  DateOnly returns a value in 'YYYY-MM-DD' format (unless `{formatLocale: true}` is passed as an option, in which case it returns the date in the users local format (e.g. reversed M/D, D/M for US vs. Europe).  If the date is invalid, it will return today's date.  `DateOnlyNull()` will return a null if an invalid date is passed.
 
-#### Date-only parsing
+## Parsing
 Some key parsing usages of `DateOny()` include...
 ```
 DateOnly('1/1/2000') 
@@ -35,7 +35,7 @@ DateOnly('2000-01-01', {formatLocale: true})
 ```
 Result: 1/1/2000
 
-#### Date-only manipulation
+## Manipulation
 Now for some fun stuff... `DateOnly()` can also perform a range of manipulations:
 ```
 DateOnly('1/1/2000', {days: 1})
