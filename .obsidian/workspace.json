@@ -166,8 +166,10 @@
   },
   "active": "1c8a35fe176ddfc2",
   "lastOpenFiles": [
-    "dev/Date Management Functions.md",
+    "dev/Date Management/Date-Time Management Functions.md",
+    "dev/Date Management/Date Management Functions.md",
     "dev/Home.md",
+    "dev/Date Management",
     "Date Functions.md",
     "dev/Stages.md",
     "dev/UnselectedIDList.md",

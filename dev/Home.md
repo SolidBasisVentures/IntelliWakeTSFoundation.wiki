@@ -9,3 +9,4 @@ Eventually, it was easier to take those code arounds and just build out the rest
 The basic premise of these functions is that you can provide any format you like as an input (Javascript Date object, date string (MM/DD/YYYY, YYYY-MM-DD), date/time string, time string, ISO date time string (in a variety of flavors)) and it can parse, manipulate and format them.
 
 [[Date Management Functions]]
+[[Date-Time Management Functions]]
