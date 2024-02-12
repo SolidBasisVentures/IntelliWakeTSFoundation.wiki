@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dev/Date Management/Date-Time Management Functions.md",
+                "file": "dev/Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -79,7 +79,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#Formatting",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -96,8 +96,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -117,7 +116,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "dev/Date Management/Date-Time Management Functions.md",
+                "file": "dev/Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -134,7 +133,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "dev/Date Management/Date-Time Management Functions.md",
+                "file": "dev/Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -157,7 +156,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dev/Date Management/Date-Time Management Functions.md"
+                "file": "dev/Home.md"
               }
             }
           }
@@ -178,11 +177,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "e8fb67944d7869e7",
+  "active": "1c8a35fe176ddfc2",
   "lastOpenFiles": [
-    "dev/Date Management/Date Management Functions.md",
-    "dev/Date Management/Date-Time Management Functions.md",
+    "dev/_Sidebar.md",
     "dev/Home.md",
+    "dev/Date Management/Date-Time Management Functions.md",
+    "dev/Date Management/Date Management Functions.md",
     "dev/Date Management",
     "Date Functions.md",
     "dev/Stages.md",
@@ -195,7 +195,6 @@
     "dev/IPaginatorResponse.md",
     "dev/EQuarter.md",
     "dev/Exports.md",
-    "dev/_Sidebar.md",
     "dev/IAddress.md",
     "dev/IMonth.md",
     "dev/IPaginatorRequest.md",

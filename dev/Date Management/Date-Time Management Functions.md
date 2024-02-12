@@ -6,7 +6,7 @@ There are multiple functions that parse dates.  Each of these functions could in
 ```
 DateParseTS('1/1/2000 14:00:00')
 ```
-Returns a TimeStamp (thus the TS) in Epoch format (which is the unix number of milliseconds since Jan 1, 1970), or null if the date passed in cannot be parsed.
+Returns an integer which is the timestamp (thus the TS) in Epoch format (which is the unix number of milliseconds since Jan 1, 1970), or null if the date passed in cannot be parsed.
 
 ```
 DateISO('1/1/2000 14:00:00') 
