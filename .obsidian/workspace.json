@@ -44,7 +44,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "dev/Date Management/Sort Functions.md",
+                "file": "dev/_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "dev/Date Management/Sort Functions.md",
+                "file": "dev/_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dev/Date Management/Sort Functions.md"
+                "file": "dev/_Sidebar.md"
               }
             }
           }
@@ -171,12 +171,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "73cf32765f77e5ae",
+  "active": "bb799bdefb9dc0e6",
   "lastOpenFiles": [
+    "dev/Date Management/Sort Functions.md",
     "dev/_Sidebar.md",
     "dev/Home.md",
     "dev/Date Management/Date-Time Management Functions.md",
-    "dev/Date Management/Sort Functions.md",
     "dev/Date Management/Date Management Functions.md",
     "dev/Date Management",
     "Date Functions.md",
