@@ -1,5 +1,7 @@
-[[Date Functions]]
+[[Home]]
 
-[[Date-Time Management Functions]]
+[[Date-Time Functions Overview]]
+- [[Date Functions]]
+- [[Date-Time Management Functions]]
 
 [[Sort Functions]]
