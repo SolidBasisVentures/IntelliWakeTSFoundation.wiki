@@ -132,7 +132,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "dev/Format/Format Utilities.md",
+                "file": "dev/Format/HTML Format Functions.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -149,7 +149,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "dev/Format/Format Utilities.md",
+                "file": "dev/Format/HTML Format Functions.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dev/Format/Format Utilities.md"
+                "file": "dev/Format/HTML Format Functions.md"
               }
             }
           }
@@ -193,10 +193,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "73cf32765f77e5ae",
+  "active": "e057ec665e1c8871",
   "lastOpenFiles": [
-    "dev/_Sidebar.md",
     "dev/Format/Format Utilities.md",
+    "dev/_Sidebar.md",
     "dev/Format/HTML Format Functions.md",
     "dev/Format/String Format Functions.md",
     "dev/Format/Numeric Format Functions.md",

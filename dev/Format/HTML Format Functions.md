@@ -17,7 +17,7 @@ Just like it sounds, but leverages CleanScripts to make sure it is clean to disp
 TextToHTML('This is a
 Test')
 ```
-'This is a<br/>Test'
+`This is a<br/>Test`
 
 ## HTMLToText
 In reverse, let's get some plain text out of an HTML string:
