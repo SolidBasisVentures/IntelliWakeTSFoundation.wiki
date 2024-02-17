@@ -8,12 +8,12 @@ Common Examples:
 ```
 DateOnly('01/01/2000', {years: 1, quarters: 2, weeks: 2, days: 2, week: 'EndOf', formatLocale: true})
 ```
-Result: 7/21/2001
+7/21/2001
 
 ```
 DateFormat('LocalDoWTime', '2000-01-01T21:00:00.000Z')
 ```
-Results in: 'Sa, 1/1/2000 4:00 pm' (If you're in the Eastern Time Zone)
+'Sa, 1/1/2000 4:00 pm' (If you're in the Eastern Time Zone)
 
 Other functions exist for handling day of week, comparisons, durations, etc.
 
