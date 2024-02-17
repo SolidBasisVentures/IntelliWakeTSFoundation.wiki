@@ -10,25 +10,29 @@
           {
             "id": "1c8a35fe176ddfc2",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
                 "file": "dev/Home.md",
                 "mode": "source",
                 "source": false
-              }
+              },
+              "pinned": true
             }
           },
           {
             "id": "bb799bdefb9dc0e6",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
                 "file": "dev/_Sidebar.md",
                 "mode": "source",
                 "source": true
-              }
+              },
+              "pinned": true
             }
           },
           {
@@ -37,7 +41,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dev/Date Management/Date-Time Functions Overview.md",
+                "file": "dev/Array Management/Enum Functions.md",
                 "mode": "source",
                 "source": false
               }
@@ -56,7 +60,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dev/Date Management/Advanced Date-Time Management.md",
+                "file": "dev/Array Management/Search Functions.md",
                 "mode": "source",
                 "source": false
               }
@@ -128,7 +132,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "dev/Date Management/Date-Time Functions Overview.md",
+                "file": "dev/Array Management/Search Functions.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -145,7 +149,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "dev/Date Management/Date-Time Functions Overview.md",
+                "file": "dev/Array Management/Search Functions.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -168,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dev/Date Management/Date-Time Functions Overview.md"
+                "file": "dev/Array Management/Search Functions.md"
               }
             }
           }
@@ -189,16 +193,20 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "73cf32765f77e5ae",
+  "active": "e057ec665e1c8871",
   "lastOpenFiles": [
-    "dev/Date Management/Advanced Date-Time Management.md",
-    "dev/Date Management/Date-Time Functions Overview.md",
-    "dev/Home.md",
+    "dev/Array Management/Sort Functions.md",
+    "dev/Array Management/Search Functions.md",
+    "dev/Array Management/Enum Functions.md",
+    "dev/Array Management/Array Utilities.md",
     "dev/_Sidebar.md",
+    "dev/Date Management/Date-Time Utilities.md",
+    "dev/Home.md",
+    "dev/Date Management/Advanced Date-Time Management.md",
+    "dev/Date Management/Timezone Functions.md",
     "dev/Date Management/Date-Time Management Functions.md",
     "dev/Date Management/Date Management Functions.md",
-    "dev/Sorting/Sort Functions.md",
-    "dev/Sorting",
+    "dev/Array Management",
     "dev/Date Management/Time Management Functions.md",
     "dev/Date Management",
     "Date Functions.md",
@@ -214,10 +222,6 @@
     "dev/Exports.md",
     "dev/IAddress.md",
     "dev/IMonth.md",
-    "dev/IPaginatorRequest.md",
-    "dev/IDates.md",
-    "dev/ICS.IEvent.md",
-    "dev/ICS.md",
-    "stable/Home.md"
+    "dev/IPaginatorRequest.md"
   ]
 }

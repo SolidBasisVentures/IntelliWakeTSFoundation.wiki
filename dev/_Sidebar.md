@@ -1,9 +1,12 @@
 [[Home]]
 
-[[Date-Time Functions Overview]]
+[[Date-Time Utilities]]
 - [[Date Functions]]
 - [[Date-Time Management Functions]]
 - [[Time Management Functions]]
 - [[Advanced Date-Time Management]]
 
-[[Sort Functions]]
+[[Array Utilities]]
+- [[Sort Functions]]
+- [[Search Functions]]
+- [[Enum Functions]]
