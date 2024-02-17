@@ -6,8 +6,10 @@
 - [[Time Management Functions]]
 - [[Advanced Date-Time Management]]
 
-[[String Utilities]]
-- [[Numeric Functions]]
+[[Format Utilities]]
+- [[Numeric Format Functions]]
+- [[String Format Functions]]
+- [[HTML Format Functions]]
 
 [[Array Utilities]]
 - [[Sort Functions]]

@@ -7,10 +7,10 @@ The basic premise of the date/time functions is that you can provide any format 
 [[Date-Time Utilities]]
 
 
-## String Utilities
-Sometimes you just need to do some simple string manipulation, but coming up with the right mechanism use isn't always straight forward.  These utilities provide some great ways to get strings formatted for common needs.
+## Format Utilities
+Sometimes you just need to do some simple manipulation to format things nicely for users, but coming up with the right mechanism use isn't always straight forward.  These utilities provide some great ways to get strings and numbers formatted for common needs.
 
-[[String Utilities]]
+[[Format Utilities]]
 
 ## Array Utilities
 Javascript has an `array.sort()` function.  But, it's implementation is inconsistent (comparison by subtraction for numbers, trying to get strings to sort case-insensitive, comparing dates and/or times, binaries, etc.).  And then, if you want to sort by multiple conditions, the syntax is complicated to the point where it may not be obvious what the intent of the original developer was.

@@ -1,14 +1,5 @@
 Getting numbers presented to the user in a way they can easily digest, with comma's, limited decimal places, etc. is the goal of these functions.
 
-## Strings to numbers
-Let's start from the other direction first.  Sometimes users type all kinds of things in an input box, and you just need to store it in the database as number.  
-
-We can clean all that up for you very simply with `CleanNumber(value, precision)`.  Try:
-```
-CleanNumber('$12,345.674', 2)
-```
-12345.67
-
 ## Digits
 Sometimes you just need a nicely formatted number:
 ```

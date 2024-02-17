@@ -49,6 +49,10 @@ ToCamelCase('user_token')
 
 ## Details
 
-Numbers need to be formatted to present to users in a friendly way.  Boy, are you in luck!  We've got a bunch of functions here: [[Numeric Functions]]
+Numbers need to be formatted to present to users in a friendly way.  Boy, are you in luck!  We've got a bunch of functions here: [[Numeric Format Functions]]
+
+Strings also need to be parsed in a variety of ways, including into other string formats, and sometimes back into numbers.  Check these out: [[String Format Functions]]
+
+HTML sometimes needs to be manipulated or displayed in a safe way, [[HTML Format Functions]]
 
 

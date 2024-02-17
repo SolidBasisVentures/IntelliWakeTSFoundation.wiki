@@ -41,7 +41,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dev/String Management/String Utilities.md",
+                "file": "dev/Format/Format Utilities.md",
                 "mode": "source",
                 "source": false
               }
@@ -60,7 +60,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dev/String Management/Numeric Functions.md",
+                "file": "dev/Format/HTML Format Functions.md",
                 "mode": "source",
                 "source": false
               }
@@ -132,7 +132,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "dev/String Management/Numeric Functions.md",
+                "file": "dev/Format/Format Utilities.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -149,7 +149,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "dev/String Management/Numeric Functions.md",
+                "file": "dev/Format/Format Utilities.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dev/String Management/Numeric Functions.md"
+                "file": "dev/Format/Format Utilities.md"
               }
             }
           }
@@ -193,25 +193,27 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "e057ec665e1c8871",
+  "active": "73cf32765f77e5ae",
   "lastOpenFiles": [
-    "dev/String Management/String Utilities.md",
     "dev/_Sidebar.md",
+    "dev/Format/Format Utilities.md",
+    "dev/Format/HTML Format Functions.md",
+    "dev/Format/String Format Functions.md",
+    "dev/Format/Numeric Format Functions.md",
     "dev/Home.md",
-    "dev/String Management/Numeric Functions.md",
-    "dev/Array Management/Array Utilities.md",
-    "dev/Array Management/Search Functions.md",
-    "dev/Array Management/Enum Functions.md",
-    "dev/String Management",
-    "dev/Array Management/Sort Functions.md",
-    "dev/Date Management/Date-Time Utilities.md",
-    "dev/Date Management/Advanced Date-Time Management.md",
+    "dev/Array/Array Utilities.md",
+    "dev/Array/Search Functions.md",
+    "dev/Array/Enum Functions.md",
+    "dev/Format",
+    "dev/Array/Sort Functions.md",
+    "dev/Date/Date-Time Utilities.md",
+    "dev/Date/Advanced Date-Time Management.md",
     "dev/Date Management/Timezone Functions.md",
-    "dev/Date Management/Date-Time Management Functions.md",
-    "dev/Date Management/Date Management Functions.md",
-    "dev/Array Management",
-    "dev/Date Management/Time Management Functions.md",
-    "dev/Date Management",
+    "dev/Date/Date-Time Management Functions.md",
+    "dev/Date/Date Management Functions.md",
+    "dev/Array",
+    "dev/Date/Time Management Functions.md",
+    "dev/Date",
     "Date Functions.md",
     "dev/Stages.md",
     "dev/UnselectedIDList.md",
@@ -221,8 +223,6 @@
     "dev/IQuarter.md",
     "dev/IPhoneComponents.md",
     "dev/IPaginatorResponse.md",
-    "dev/EQuarter.md",
-    "dev/Exports.md",
-    "dev/IAddress.md"
+    "dev/EQuarter.md"
   ]
 }
