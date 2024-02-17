@@ -28,3 +28,15 @@ In order to accomplish this, you would need to handle the following cases:
 - Search numbers just like strings
 - Make sure each line that is valid met all the conditions of each word the user provided
 
+## SearchRows(array, search string) function
+The `SearchRows()` function performs all of this analysis very quickly, and returns an array of rows that meet all the criteria of the search string:
+
+```
+SearchRows(people, 'John')
+```
+[  
+   {id: 1, first_name: 'John', last_name: 'Jones', age: 27, roles: ['Director', 'VP']},  
+   {id: 4, first_name: 'Jack', last_name: 'Johnson', age: 42, roles: ['Manager', 'Button Pusher']}  
+]  
+
+Additionally, you may need to search just one Row as part of another computation, like maybe in a `.reduce()` function so that you don't have to filter the array twice.  In that case you can use the `SearchRow(object, search string)` function which simply returns a boolean letting you know if the object meets the criteria of the search string

@@ -6,6 +6,9 @@
 - [[Time Management Functions]]
 - [[Advanced Date-Time Management]]
 
+[[String Utilities]]
+- [[Numeric Functions]]
+
 [[Array Utilities]]
 - [[Sort Functions]]
 - [[Search Functions]]

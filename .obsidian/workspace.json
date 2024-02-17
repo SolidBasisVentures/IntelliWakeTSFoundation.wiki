@@ -41,7 +41,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dev/Array Management/Enum Functions.md",
+                "file": "dev/String Management/String Utilities.md",
                 "mode": "source",
                 "source": false
               }
@@ -60,7 +60,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dev/Array Management/Search Functions.md",
+                "file": "dev/String Management/Numeric Functions.md",
                 "mode": "source",
                 "source": false
               }
@@ -132,7 +132,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "dev/Array Management/Search Functions.md",
+                "file": "dev/String Management/Numeric Functions.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -149,7 +149,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "dev/Array Management/Search Functions.md",
+                "file": "dev/String Management/Numeric Functions.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dev/Array Management/Search Functions.md"
+                "file": "dev/String Management/Numeric Functions.md"
               }
             }
           }
@@ -195,13 +195,16 @@
   },
   "active": "e057ec665e1c8871",
   "lastOpenFiles": [
-    "dev/Array Management/Sort Functions.md",
+    "dev/String Management/String Utilities.md",
+    "dev/_Sidebar.md",
+    "dev/Home.md",
+    "dev/String Management/Numeric Functions.md",
+    "dev/Array Management/Array Utilities.md",
     "dev/Array Management/Search Functions.md",
     "dev/Array Management/Enum Functions.md",
-    "dev/Array Management/Array Utilities.md",
-    "dev/_Sidebar.md",
+    "dev/String Management",
+    "dev/Array Management/Sort Functions.md",
     "dev/Date Management/Date-Time Utilities.md",
-    "dev/Home.md",
     "dev/Date Management/Advanced Date-Time Management.md",
     "dev/Date Management/Timezone Functions.md",
     "dev/Date Management/Date-Time Management Functions.md",
@@ -220,8 +223,6 @@
     "dev/IPaginatorResponse.md",
     "dev/EQuarter.md",
     "dev/Exports.md",
-    "dev/IAddress.md",
-    "dev/IMonth.md",
-    "dev/IPaginatorRequest.md"
+    "dev/IAddress.md"
   ]
 }

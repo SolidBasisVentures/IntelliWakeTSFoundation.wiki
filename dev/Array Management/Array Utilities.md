@@ -1,6 +1,6 @@
 The basic premise of these functions is to offer simplicity for some of the more complex array-related tasks in Javascript.
 
-We couldn't find a way to simplify [].reduce()... sorry!
+We couldn't find a way to simplify [].reduce()... sorry!  But, what a great function!  Learn it if you don't know how to use it already.
 
 But these other functions provide some nice consistency and readability.
 
@@ -21,6 +21,17 @@ But these other functions provide some nice consistency and readability.
   { id: 2, name: 'ZZZ' }  
 ]
 
+```
+SearchRows([  
+   {id: 1, name: 'AAA'},  
+   {id: 2, name: 'ZZZ'},  
+   {id: 3, name: 'ccc'},  
+   {id: 4, name: 'BBB'}  
+], 'zz') 
+```
+[  
+  { id: 2, name: 'ZZZ' }  
+]
 ## Details
 
 Sorting is the first area we simplified.  Trust me, you want to use this function EVERY TIME YOU SORT: [[Sort Functions]]
