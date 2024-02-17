@@ -1,8 +1,8 @@
 [[Home]]
 
 [[Date-Time Utilities]]
-- [[Date Functions]]
 - [[Date-Time Management Functions]]
+- [[Date Management Functions]]
 - [[Time Management Functions]]
 - [[Advanced Date-Time Management]]
 

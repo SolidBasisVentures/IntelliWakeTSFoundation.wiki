@@ -48,7 +48,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       },
       {
         "id": "1fe9f3a2076adeab",
@@ -132,7 +132,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "dev/Format/HTML Format Functions.md",
+                "file": "dev/_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -149,7 +149,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "dev/Format/HTML Format Functions.md",
+                "file": "dev/_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dev/Format/HTML Format Functions.md"
+                "file": "dev/_Sidebar.md"
               }
             }
           }
@@ -193,11 +193,11 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "e057ec665e1c8871",
+  "active": "bb799bdefb9dc0e6",
   "lastOpenFiles": [
+    "dev/Format/HTML Format Functions.md",
     "dev/Format/Format Utilities.md",
     "dev/_Sidebar.md",
-    "dev/Format/HTML Format Functions.md",
     "dev/Format/String Format Functions.md",
     "dev/Format/Numeric Format Functions.md",
     "dev/Home.md",
