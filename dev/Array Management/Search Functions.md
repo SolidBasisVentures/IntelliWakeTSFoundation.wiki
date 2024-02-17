@@ -10,18 +10,15 @@ Users often want to be able to search a table of data that you are presenting th
 ```
 
 The user when searching these items would expect the following results from the following search strings:
-| Search Criteria| Resulting ID's |
-| --- | --- |
-| John | 1, 4 |
-
-- 'John' - ID's 1 & 4
-- 'Johnson' - ID 4
-- 'JOHN JACK' - ID 4
-- 'vp' - ID's 1 & 2
-- 'button' - ID's 3 & 4
-- 'john 2' - ID's 1 & 4
-- 'johns 2' - ID 4
-- '2' - ID's 1, 2 & 4
+| Search Criteria| Resulting ID's | Reason |
+| --- | --- | --- |
+| John | 1, 4 | First or last name |
+| Johnson | 4 | Last name only |
+| JOHN JACK | 4 | First and last name |
+| vp | 1, 2 | People with the VP role |
+| button | 3, 4 | People with Button in the role |
+| john 2 | 1, 4 | First or last name, and has a 2 in age |
+| 2 | 1, 2 & 4 | ID or age has a 2 |
 
 In order to accomplish this, you would need to handle the following cases:
 - Search every field value
