@@ -60,7 +60,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dev/Format/HTML Format Functions.md",
+                "file": "dev/Generic Functions.md",
                 "mode": "source",
                 "source": false
               }
@@ -195,13 +195,19 @@
   },
   "active": "bb799bdefb9dc0e6",
   "lastOpenFiles": [
-    "dev/Format/HTML Format Functions.md",
     "dev/Format/Format Utilities.md",
     "dev/_Sidebar.md",
-    "dev/Format/String Format Functions.md",
-    "dev/Format/Numeric Format Functions.md",
     "dev/Home.md",
-    "dev/Array/Array Utilities.md",
+    "dev/Generic Functions.md",
+    "dev/Format/Numeric Format Functions.md",
+    "dev/Array/Array and Object Utilities.md",
+    "dev/Format/String Format Functions.md",
+    "dev/Array/Object Functions.md",
+    "dev/Array/Array Functions.md",
+    "dev/Object/Object Utilities.md",
+    "dev/Object",
+    "dev/Format/HTML Format Functions.md",
+    "dev/Format/Numeric Manipulation Functions.md",
     "dev/Array/Search Functions.md",
     "dev/Array/Enum Functions.md",
     "dev/Format",
@@ -218,11 +224,6 @@
     "dev/Stages.md",
     "dev/UnselectedIDList.md",
     "dev/IWeekNumber.md",
-    "dev/ISortColumn.md",
-    "dev/ISearchOptions.md",
-    "dev/IQuarter.md",
-    "dev/IPhoneComponents.md",
-    "dev/IPaginatorResponse.md",
-    "dev/EQuarter.md"
+    "dev/ISortColumn.md"
   ]
 }

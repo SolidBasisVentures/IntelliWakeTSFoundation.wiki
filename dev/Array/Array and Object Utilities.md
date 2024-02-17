@@ -1,4 +1,4 @@
-The basic premise of these functions is to offer simplicity for some of the more complex array-related tasks in Javascript.
+The basic premise of these functions is to offer simplicity for some of the more complex array and object related tasks in Javascript.
 
 We couldn't find a way to simplify [].reduce()... sorry!  But, what a great function!  Learn it if you don't know how to use it already.
 
@@ -33,6 +33,10 @@ SearchRows([
   { id: 2, name: 'ZZZ' }  
 ]
 ## Details
+
+General object functions are here: [[Object Functions]]
+
+General array functions are here: [[Array Functions]]
 
 Sorting is the first area we simplified.  Trust me, you want to use this function EVERY TIME YOU SORT: [[Sort Functions]]
 

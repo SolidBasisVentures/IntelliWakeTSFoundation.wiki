@@ -1,6 +1,13 @@
 # IntelliWakeTSFoundation
 IntelliwakeTSFoundation, short for the IntelliWake TypeScript Foundation Library provides multiple helper functions that are not present in vanilla JavaScript.
 
+This library is meant to be used both on the client side and the server side.
+
+## Generic Functions
+Here are a few basic functions that are nice to re-use in multiple scenarios.
+
+[[Generic Functions]]
+
 ## Date and Date/Time Utilities
 The basic premise of the date/time functions is that you can provide any format you like as an input (Javascript Date object, date string (MM/DD/YYYY, YYYY-MM-DD), date/time string, time string, ISO date time string (in a variety of flavors)) and it can parse, manipulate, compare and format them.
 
@@ -17,4 +24,4 @@ Javascript has an `array.sort()` function.  But, it's implementation is inconsis
 
 The idea behind this implementation is to handle sorts in a consistent way and vastly simplify the process of stacked sorting.
 
-[[Array Utilities]]
+[[Array and Object Utilities]]

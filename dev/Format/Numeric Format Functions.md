@@ -127,3 +127,11 @@ Again, store the numbers, display readable:
 FormatTaxID('112222222')
 ```
 '11-2222222'
+
+
+## Extract the Whole and Decimal portions of a number
+Ever need the whole and/or decimal parts of a number, but forget your middle school math class?
+```
+ExtractWholeDecimal(123.45)
+```
+{whole: 123, decimal: 0.45}
