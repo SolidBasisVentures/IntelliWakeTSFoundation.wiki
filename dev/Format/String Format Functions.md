@@ -55,10 +55,8 @@ Need an address formatted into a single row?  How about this?
 ```
 AddressMultiRow({   address_1: '111 Main Street',   address_2: 'Suite 100',   city: 'Burr Ridge',   state: 'IL',   zip: '61257', })
 ```
-111 Main Street
-
-Suite 100
-
+111 Main Street\n
+Suite 100\n
 Burr Ridge, IL  61257
 
 Note that `AddressMultiRow(object, prefix)` can accept a prefix, so if your object has a property like 'start_address_1', simply send 'start_' in the prefix argument.
