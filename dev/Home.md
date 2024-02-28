@@ -25,3 +25,10 @@ Javascript has an `array.sort()` function.  But, it's implementation is inconsis
 The idea behind this implementation is to handle sorts in a consistent way and vastly simplify the process of stacked sorting.
 
 [[Array and Object Utilities]]
+
+## Paginator Utilities
+Pagination is critical for handling large amounts of data effectively in web browser.  However, implementing pagination takes a fair bit of coordination between the client and server side components so that the user is presented with a simple list of available page numbers with the server handling the complexity of querying the database effectively.
+
+Since pagination is integrated and highly reliant on the back-end, the documentation for these utilities has been consolidated in our IntelliWake Node library:
+
+[IntelliWake Node Paginator](https://github.com/SolidBasisVentures/IntelliWakeTSNode/wiki/Paginator-Utilities)
