@@ -33,6 +33,12 @@ DateOnly('2000-01-01', {formatLocale: true})
 ```
 1/1/2000
 
+Ever get a date from some ancient system in some weird format?  Well, you can tell `DateOnly()` how to interpret the string by providing a `fromFormat` option as follows:
+```
+DateOnly('20000101', {fromFormat: 'YYYYMMDD'})
+```
+1/1/2000
+
 ## Manipulation
 Now for some fun stuff... `DateOnly()` can also perform a range of manipulations:
 ```

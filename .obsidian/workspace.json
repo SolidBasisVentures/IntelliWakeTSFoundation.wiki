@@ -6,6 +6,7 @@
       {
         "id": "1e970b2f89bb4db8",
         "type": "tabs",
+        "dimension": 36.66191155492154,
         "children": [
           {
             "id": "1c8a35fe176ddfc2",
@@ -52,6 +53,7 @@
       {
         "id": "1fe9f3a2076adeab",
         "type": "tabs",
+        "dimension": 63.338088445078455,
         "children": [
           {
             "id": "e057ec665e1c8871",
@@ -59,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dev/Generic Functions.md",
+                "file": "dev/Date/Date Management Functions.md",
                 "mode": "source",
                 "source": false
               }
@@ -131,7 +133,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "dev/Home.md",
+                "file": "dev/Date/Date Management Functions.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -148,7 +150,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "dev/Home.md",
+                "file": "dev/Date/Date Management Functions.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -171,7 +173,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dev/Home.md"
+                "file": "dev/Date/Date Management Functions.md"
               }
             }
           }
@@ -192,14 +194,14 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "1c8a35fe176ddfc2",
+  "active": "e057ec665e1c8871",
   "lastOpenFiles": [
+    "dev/Home.md",
     "dev/_Sidebar.md",
     "dev/Generic Functions.md",
     "dev/Paginator/Paginator Utilities.md",
     "dev/Paginator",
     "dev/Format/Format Utilities.md",
-    "dev/Home.md",
     "dev/Format/String Format Functions.md",
     "dev/Format/Numeric Format Functions.md",
     "dev/Array/Array and Object Utilities.md",
