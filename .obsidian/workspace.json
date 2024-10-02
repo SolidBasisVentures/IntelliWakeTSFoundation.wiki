@@ -66,19 +66,8 @@
                 "source": false
               }
             }
-          },
-          {
-            "id": "0572e6a49c6f9509",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.5.8"
-              }
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -205,7 +194,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "0572e6a49c6f9509",
+  "active": "e057ec665e1c8871",
   "lastOpenFiles": [
     "dev/Home.md",
     "dev/_Sidebar.md",
