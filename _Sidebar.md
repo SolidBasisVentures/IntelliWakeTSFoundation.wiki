@@ -20,5 +20,6 @@
 - [[Sort Functions]]
 - [[Search Functions]]
 - [[Enum Functions]]
+- [[Importers]]
 
  [IntelliWake Node Paginator](https://github.com/SolidBasisVentures/IntelliWakeTSNode/wiki/Paginator-Utilities)
